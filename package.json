@@ -1,0 +1,24 @@
+{
+  "name": "bbva-playwright",
+  "version": "1.0.0",
+  "description": "BBVA Playwright E2E Testing Framework",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test --ui",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report",
+    "trace": "npx playwright show-trace"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.53.0",
+    "@types/node": "^22.15.23"
+  },
+  "dependencies": {
+    "playwright": "^1.53.0"
+  }
+}
