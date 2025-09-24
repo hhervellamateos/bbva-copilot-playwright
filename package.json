@@ -3,10 +3,12 @@
   "version": "1.0.0",
   "description": "[![Playwright Tests](https://img.shields.io/badge/playwright-tests-green)](https://playwright.dev/)\r [![TypeScript](https://img.shields.io/badge/typescript-blue)](https://www.typescriptlang.org/)\r [![Jira Integration](https://img.shields.io/badge/jira-integrated-blue)](https://www.atlassian.com/software/jira)",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "scripts": {},
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.55.1",
+    "@types/node": "^24.5.2"
+  }
 }
